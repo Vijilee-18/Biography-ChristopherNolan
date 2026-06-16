@@ -1,0 +1,125 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+}
+#hero-section{
+    background: url(images/image4jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+.logo-nav-section{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 600px;
+}
+#name{
+    padding:35px;
+    color: white;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+ul{
+    display: flex;
+    justify-content: center;
+}
+.nav-section li{
+    list-style-type: none;
+    display: flex;
+    padding: 5px;
+    padding-right: 19px;
+    margin-left:18px;
+    margin-top: 32px;
+}
+.nav-section a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-family: sans-serif;
+    font-weight: bold;
+}
+.image-deatail-section{
+    padding:34px;
+}
+.left-section{
+    margin-top: -121px;
+}
+#story{
+    color:hsl(0, 93%, 47%);
+    font-size: 16px;
+}
+#left-name{
+    color: white;
+    margin-top: 12px;
+    font-size: 30px;
+}
+#brief{
+    font-size: 23px;
+    color: violet;
+}
+#biography{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    padding:35px;
+    background-color: hsl(0, 0%, 91%);
+}
+#bio-heading{
+    font-size: 26px;
+}
+#biography-para{
+    padding: 10px;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 18px;
+}
+#early-life,#Early-career{
+    padding: 10px;
+    font-family:'Times New Roman', Times, serif;
+    font-size: 18px;
+}
+.child-hood-image{
+    padding-left: 183px;
+}
+#nolan-tennage{
+    width: 295px;
+    height: 207px;
+    border-radius: 10px;
+}
+#films{
+    padding: 35px;
+}
+.films-section{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+    padding: 10px;
+}
+#dark-knight , #oppenheimer , #interstellar ,#tenet ,#inception{
+    height: 326px;
+    border-radius: 11px;
+}
+#dark-knight:hover , #oppenheimer:hover , #interstellar:hover ,#tenet:hover ,#inception:hover{
+    transform: translateY(-10px);
+    transition: .3s ease;
+}
+#footer{
+    padding: 35px;
+    background-color:black
+}
+#footer-section{
+    display: grid;
+    grid-template-columns: 1fr ;
+}
+#footer-heading , #footer-right-heading{
+    font-size: 20px;
+    color: white;
+}
+#footer-paragraph{
+    padding:9px;
+    font-size: 18px;
+    font-family: 'Times New Roman', Times, serif;
+    color: white;
+}
+
+#footer-section a{
+    text-decoration: none;
+    
+}
